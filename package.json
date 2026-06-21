@@ -1,0 +1,20 @@
+{
+  "name": "explain",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Explain MVP monorepo",
+  "engines": {
+    "node": ">=20.19.4"
+  },
+  "workspaces": [
+    "backend",
+    "apps/mobile",
+    "apps/admin"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:mobile": "npm --workspace apps/mobile run start",
+    "dev:admin": "npm --workspace apps/admin run dev",
+    "test": "npm --workspace backend test"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Explain",
+    "slug": "explain",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "explain",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0C10",
+    "primaryColor": "#F6C445",
+    "icon": "./assets/icon.png",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0C10"
+    },
+    "ios": {
+      "bundleIdentifier": "com.explain.app",
+      "buildNumber": "1",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Explain accede alla libreria per selezionare il video da spiegare.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.explain.app",
+      "versionCode": 1,
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0C10"
+      },
+      "permissions": [
+        "INTERNET",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "extra": {
+      "apiBaseUrl": null
+    },
+    "plugins": [
+      "expo-video",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Explain accede ai tuoi video per permetterti di caricare una spiegazione.",
+          "cameraPermission": false
+        }
+      ]
+    ]
+  }
+}

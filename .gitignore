@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Backend runtime artifacts (DB e video caricati: non vanno versionati)
+backend/explain.sqlite
+backend/explain.sqlite-journal
+backend/uploads/
+
+# Expo / Metro
+.expo/
+.expo-shared/
+web-build/
+
+# Native projects generati da prebuild (expo run:ios / run:android)
+apps/mobile/ios/
+apps/mobile/android/
+
+# Build output
+dist/
+build/
+apps/admin/dist/
+
+# Credenziali firma mobile
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.keystore
+
+# Logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
